@@ -1,3 +1,11 @@
+# About
+
+Native macOS dynamic wallpaper menubar app created automatically in 7m 9s by OpenCode using Claude Haiku 4.5. Using swift. Select any mp4 video file and set as dynamic wallpaper.
+
+This project is only a test of opencode and claude Haiku 4.5's ability. for the moment no further development plans for additional functions.
+
+For MacOS dynamic wallpaper, you can select https://wallspace.app/ or other functional apps.
+
 # Video Wallpaper - macOS Dynamic Wallpaper App
 
 A lightweight macOS menu bar application that allows you to set MP4 video files as your desktop wallpaper with seamless looping.
